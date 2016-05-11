@@ -1,7 +1,7 @@
 Welcome to the xmail wiki!
 
-
 # xmail (Perl Version)
+# xmail.sh (Shell Version)
 Command line email tool, notify tool, very easy-to-use. Perl and Bash-shell version provide.
 
 ## Usage
@@ -30,4 +30,3 @@ Command line email tool, notify tool, very easy-to-use. Perl and Bash-shell vers
 
 <code> sudo mv xmail /usr/xmail </code>
 
-# xmail.sh (Shell Version)
